@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://ucenfotec.ac.cr/wp-content/uploads/2021/12/Logo-Ucenfotec-250-105-.png" alt="Universidad Cenfotec" width="300"/>
+<img src="https://ucenfotec.ac.cr/wp-content/uploads/2021/12/Logo-Ucenfotec-250-105-.png" width="300"/>
+
+<br><br><br>
+
+<p style="font-size:28px;"><strong>Universidad Cenfotec</strong></p>
+
+<p style="font-size:22px;">Proyecto de Ingeniería de Software 2</p>
 
 <br><br>
 
-# Universidad Cenfotec  
-## Proyecto de Ingeniería de Software 2  
+<p style="font-size:26px;"><strong>Ficha Técnica del Equipo</strong></p>
 
-<br><br>
-
-# Ficha Técnica del Equipo  
-## Hummingbird Solutions  
+<p style="font-size:30px;">Hummingbird Solutions</p>
 
 <br><br>
 
@@ -19,10 +21,11 @@
        alt="Hummingbird Solutions Logo" 
        width="250"/>
 </p>
-<br><br>
 
-**Profesor:** Isaias Chavarria Mora  
-**Curso Lectivo:** C1 2026  
+<br><br><br>
+
+<p><strong>Profesor:</strong> Isaias Chavarria Mora</p>
+<p><strong>Curso Lectivo:</strong> C1 2026</p>
 
 <br><br><br>
 
