@@ -1,4 +1,4 @@
-# Introducción
+Introducción
 
 El presente documento corresponde a la ficha técnica oficial del equipo Hummingbird Solutions, conformado para el curso Proyecto de Ingeniería de Software 2 de la Universidad Cenfotec, durante el ciclo lectivo C1 2026.
 
