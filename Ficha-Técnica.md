@@ -56,7 +56,6 @@ Hummingbird Solutions
        alt="Hummingbird Solutions Logo" 
        width="250"/>
 
-## Slogan
 
 Precision en movimiento.
 
