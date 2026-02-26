@@ -46,23 +46,18 @@ San José, Costa Rica
 
 # Ámbito del sistema
 
----
 
 ## Descripción de la industria y del cliente.
 
----
 
 ## Problema a resolver
 
----
 
 ## Objetivos primarios
 
----
 
 ## Objetivos secundarios
 
----
 
 ## Restricciones o limitaciones del sistema.
 
@@ -82,11 +77,9 @@ San José, Costa Rica
 
 ## Requerimientos
 
----
 
 ### Requerimientos funcionales
 
----
 
 ### Requerimientos no funcionales
 
