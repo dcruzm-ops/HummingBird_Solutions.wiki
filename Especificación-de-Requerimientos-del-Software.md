@@ -125,6 +125,30 @@ Compensación económica otorgada a propietarios de fincas que contribuyen a la 
 
 1. **Requerimientos funcionales**
 
+| ID        | Nombre del Requerimiento                     | Descripción |
+|-----------|----------------------------------------------|------------|
+| RF-MP-01  | Registro de Propiedad                       | El sistema debe permitir que un usuario activo registre una propiedad para optar por el pago por servicios ambientales. |
+| RF-MP-02  | Selección de Ubicación en Mapa              | El sistema debe mostrar un mapa interactivo que permita seleccionar la ubicación exacta de la finca. |
+| RF-MP-03  | Identificación Geográfica Automática        | El sistema debe identificar automáticamente la provincia, cantón y distrito según la ubicación seleccionada en el mapa. |
+| RF-MP-04  | Registro de Datos Generales de la Finca     | El sistema debe permitir ingresar los siguientes datos obligatorios: tamaño de la propiedad en hectáreas (mayor a 0), tipo de superficie (plana, inclinada, muy inclinada), presencia de ríos o quebradas, cantidad de nacientes (si aplica), tipo de vegetación (seleccionable, no editable libremente) y uso de suelo (seleccionable y configurable por el administrador). |
+| RF-MP-05  | Validación de Datos Numéricos               | El sistema debe validar que el tamaño de la propiedad sea mayor a cero y acepte valores enteros o fraccionarios. |
+| RF-MP-06  | Carga de Documentos y Fotografías           | El sistema debe permitir adjuntar fotografías, planos u otros documentos relacionados con la propiedad. |
+| RF-MP-07  | Estado Inicial de Solicitud                 | El sistema debe registrar la propiedad con estado “Pendiente de Evaluación” hasta que sea revisada por un ingeniero forestal. |
+| RF-MP-08  | Gestión de Propiedades Pendientes           | El sistema debe permitir que el ingeniero forestal visualice una lista de propiedades pendientes por visitar. |
+| RF-MP-09  | Cambio de Estado a En Proceso               | El sistema debe permitir que el ingeniero forestal cambie el estado de la propiedad a “En Proceso” cuando inicie la evaluación. |
+| RF-MP-10  | Visualización de Metadatos                  | El sistema debe mostrar al ingeniero forestal los datos capturados durante el registro, incluyendo tamaño de la propiedad, tipo de vegetación, pendiente, recursos hídricos, ubicación geográfica y elevación o altitud del terreno (si está disponible). |
+| RF-MP-11  | Registro de Evaluación Técnica              | El sistema debe permitir al ingeniero forestal agregar observaciones, subir fotografías adicionales, modificar datos técnicos si corresponde y determinar si la propiedad califica o no. |
+| RF-MP-12  | Notificación de Rechazo                     | El sistema debe enviar una notificación al propietario cuando la propiedad no califique, incluyendo un resumen de hallazgos. |
+| RF-MP-13  | Aprobación de Propiedad                     | El sistema debe permitir que el ingeniero marque la propiedad como “Aprobada” cuando cumpla los criterios establecidos. |
+| RF-MP-14  | Solicitud de Cuenta Bancaria                | El sistema debe solicitar al propietario el ingreso de su cuenta bancaria después de la aprobación de la propiedad. |
+| RF-MP-15  | Cálculo Automático de Pago Base             | El sistema debe calcular un pago base mensual por hectárea configurado por el administrador. |
+| RF-MP-16  | Ajustes por Vegetación                      | El sistema debe aplicar un porcentaje adicional sobre el precio base según el tipo de vegetación configurado. |
+| RF-MP-17  | Ajustes por Recursos Hídricos               | El sistema debe aplicar un porcentaje adicional si existen ríos o quebradas y un porcentaje adicional por cada naciente registrada. |
+| RF-MP-18  | Ajustes por Pendiente                       | El sistema debe aplicar un ajuste porcentual según el tipo de pendiente. |
+| RF-MP-19  | Límite Máximo de Ajustes                    | El sistema debe garantizar que la suma total de ajustes no supere el porcentaje máximo configurado por el administrador. |
+| RF-MP-20  | Generación del Plan de Pagos                | El sistema debe generar automáticamente un plan de pagos mensual para un período anual cuando la propiedad sea aprobada. |
+| RF-MP-21  | Cambio de Estado de Pago                    | El sistema debe cambiar automáticamente el estado del pago a “Ejecutado” cuando la fecha de pago sea alcanzada. |
+| RF-MP-22  | Consulta de Pagos por el Propietario        | El sistema debe permitir al propietario consultar pagos ejecutados, pagos pendientes, próxima fecha de pago y el detalle del cálculo como comprobante tipo factura. |
 
 2. **Requerimientos no funcionales**
 
