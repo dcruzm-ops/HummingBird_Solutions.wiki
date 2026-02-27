@@ -152,4 +152,25 @@ Compensación económica otorgada a propietarios de fincas que contribuyen a la 
 
 2. **Requerimientos no funcionales**
 
----
+<h1>Requerimientos No Funcionales</h1><h2>2.1 Seguridad</h2>
+ID | Nombre del Requerimiento | Descripción
+-- | -- | --
+RNF-01 | Cifrado de Contraseñas | Las contraseñas deben almacenarse cifradas en la base de datos.
+RNF-02 | Control de Acceso por Roles | El sistema debe implementar control de acceso basado en roles.
+RNF-03 | Comunicación Segura HTTPS | Toda comunicación debe realizarse mediante protocolo HTTPS.
+RNF-04 | Generación Segura de Tokens | Los tokens deben generarse con algoritmos seguros y ser irrepetibles.
+RNF-05 | Registro de Logs Auditables | El sistema debe registrar todos los movimientos críticos en logs auditables.
+ID | Nombre del Requerimiento | Descripción
+-- | -- | --
+RNF-06 | Tiempo Máximo de Respuesta | El tiempo de respuesta del sistema no debe superar 4 segundos en condiciones normales.
+ID | Nombre del Requerimiento | Descripción
+-- | -- | --
+RNF-09 | Compatibilidad con Navegadores Modernos | El sistema debe ser accesible desde navegadores modernos.
+RNF-10 | Tiempo Máximo de Registro de Finca | El proceso de registro de finca no debe tomar más de 10 minutos en condiciones normales.
+RNF-11 | Mapa Interactivo Funcional | El mapa interactivo debe permitir selección visual de la ubicación.
+RNF-12 | Personalización de Colores | El sistema debe contar con diversos colores en su interfaz.
+ID | Nombre del Requerimiento | Descripción
+-- | -- | --
+RNF-13 | Arquitectura Modular | El sistema debe desarrollarse bajo arquitectura modular.
+RNF-14 | Documentación y Versionado del Código | El código debe estar documentado y versionado.
+
