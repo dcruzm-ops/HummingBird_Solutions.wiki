@@ -1,8 +1,10 @@
+<a id="sec-1"></a>
 ## 1. Introducción [⬆️](#tabla-de-contenidos)
 Este documento define la **Especificación de Requerimientos de Software (ERS)** para un sistema web orientado a la **gestión de fincas**, su **evaluación técnica** por parte de un **Ingeniero Forestal** y la **gestión/cálculo de pagos** bajo reglas configurables por un **Administrador**.
 
 ---
 
+<a id="tabla-de-contenidos"></a>
 ## Tabla de contenidos
 - [1. Introducción](#sec-1)
 - [2. Propósito](#sec-2)
@@ -30,15 +32,17 @@ Este documento define la **Especificación de Requerimientos de Software (ERS)**
   - [2.5 Mantenibilidad y Escalabilidad](#sec-rnf-2-5)
 
 ---
-
+<a id="sec-2"></a>
 # 2. Propósito [⬆️](#tabla-de-contenidos)
 Definir de forma clara y verificable:
 - **Qué** debe hacer el sistema (requerimientos funcionales).
 - **Bajo qué condiciones** de calidad debe operar (requerimientos no funcionales).
 - Los límites del sistema, para alinear el desarrollo y la validación del **MVP**.
 
+<a id="sec-3"></a>
 # 3. Ámbito del Sistema [⬆️](#tabla-de-contenidos)
 
+<a id="sec-3-1"></a>
 ## 3.1. Descripción de la industria y del cliente [⬆️](#tabla-de-contenidos)
 El sistema está orientado a un contexto de **gestión de fincas** donde se requiere:
 - Registro digital estructurado de propiedades.
@@ -47,6 +51,7 @@ El sistema está orientado a un contexto de **gestión de fincas** donde se requ
 - Cálculo de pagos y seguimiento de planes de pago.
 - Evidencia y trazabilidad para control interno (auditoría).
 
+<a id="sec-3-2"></a>
 ## 3.2. Problema a resolver [⬆️](#tabla-de-contenidos)
 El proceso actual (manual o disperso) dificulta:
 - Mantener consistencia y evidencia sobre cambios a información de fincas.
@@ -54,17 +59,20 @@ El proceso actual (manual o disperso) dificulta:
 - Configuración controlada de parámetros de pago.
 - Seguimiento fiable de pagos, atrasos y reportes por rol.
 
+<a id="sec-3-3"></a>
 ## 3.3. Objetivos primarios [⬆️](#tabla-de-contenidos)
 1. Permitir que el **Dueño** registre una finca con ubicación y características requeridas.
 2. Permitir que el **Ingeniero Forestal** evalúe, ajuste información y decida si califica.
 3. Calcular pagos bajo reglas claras y configurables por **Administrador**, con desglose.
 4. Mantener trazabilidad (logs/auditoría) de acciones críticas y cambios.
 
+<a id="sec-3-4"></a>
 ## 3.4. Objetivos secundarios [⬆️](#tabla-de-contenidos)
 - Mejorar la experiencia de usuario reduciendo el tiempo de registro y simplificando flujos.
 - Proveer reportes mensuales/anuales por rol.
 - Asegurar disponibilidad y respaldos periódicos para continuidad operativa.
 
+<a id="sec-3-5"></a>
 ## 3.5. Restricciones o limitaciones del sistema [⬆️](#tabla-de-contenidos)
 - El sistema **no valida automáticamente** que una cuenta bancaria pertenezca al dueño: requiere **validación humana** antes de habilitar pagos.
 - Los parámetros de pago deben ser **modificables dinámicamente** por el Administrador sin recompilar el sistema.
@@ -72,7 +80,7 @@ El proceso actual (manual o disperso) dificulta:
 - El sistema es **web** (no incluye apps móviles nativas dentro del alcance del MVP).
 
 ---
-
+<a id="sec-4"></a>
 ## 4. Definiciones o Acrónimos [⬆️](#tabla-de-contenidos)
 - **ERS:** Especificación de Requerimientos de Software.
 - **MVP:** Minimum Viable Product (entrega mínima funcional).
@@ -83,13 +91,13 @@ El proceso actual (manual o disperso) dificulta:
 - **No retroactividad:** Cambios de configuración no alteran pagos ya calculados/registrados.
 
 ---
-
+<a id="sec-5"></a>
 ## 5. Referencias [⬆️](#tabla-de-contenidos)
 - Sesiones 1 y 2 de Requerimientos del Sistema junto a los profesores del Curso Proyecto 2
 - Reuniones internas de equipo para consolidacion de requerimientos
 
 ---
-
+<a id="sec-6"></a>
 ## 6. Perspectiva del Producto [⬆️](#tabla-de-contenidos)
 Aplicación web multi-rol:
 - **Dueño de finca:** registra fincas, consulta estado, pagos e histórico.
@@ -97,9 +105,10 @@ Aplicación web multi-rol:
 - **Administrador:** parametriza reglas de pago, gestiona usuarios y accede a auditoría.
 
 ---
-
+<a id="sec-6-1"></a>
 ## 6.1. Requerimientos [⬆️](#tabla-de-contenidos)
 
+<a id="sec-6-1-1"></a>
 ### 6.1.1. Módulo: Usuarios, Roles y Autenticación [⬆️](#tabla-de-contenidos)
 
 **Descripción**  
@@ -121,6 +130,7 @@ Gestiona registro, inicio de sesión, recuperación de contraseña con token y c
 
 ---
 
+<a id="sec-6-1-2"></a>
 ### 6.1.2. Módulo: Registro de Fincas (Propiedades) [⬆️](#tabla-de-contenidos)
 
 **Descripción**  
@@ -138,6 +148,7 @@ Permite al Dueño registrar una finca con ubicación, evidencia y característic
 
 ---
 
+<a id="sec-6-1-3"></a>
 ### 6.1.3. Módulo: Visitas Técnicas y Evaluación (Ingeniero Forestal) [⬆️](#tabla-de-contenidos)
 
 **Descripción**  
@@ -158,6 +169,7 @@ Permite al Ingeniero gestionar el pipeline de evaluación, ajustar datos de la f
 
 ---
 
+<a id="sec-6-1-4"></a>
 ### 6.1.4. Módulo: Pagos, Parámetros y Plan de Pagos [⬆️](#tabla-de-contenidos)
 
 **Descripción**  
@@ -181,6 +193,7 @@ Define el cálculo de pago mensual, parametrización por admin y generación/seg
 
 ---
 
+<a id="sec-6-1-5"></a>
 ### 6.1.5. Módulo: Reportes, Trazabilidad y Auditoría [⬆️](#tabla-de-contenidos)
 
 **Descripción**  
@@ -197,9 +210,10 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RF-REP-05 | Consulta de auditoría | El Admin debe poder consultar logs/auditoría de acciones y cambios en el sistema. | Alta |
 
 ---
-
+<a id="sec-rnf"></a>
 ## Requerimientos No Funcionales
 
+<a id="sec-rnf-2-1"></a>
 ### 2.1 Seguridad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
@@ -210,6 +224,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-04 | Política de token de recuperación | El token de recuperación de contraseña debe: (1) tener validez máxima de 1 minuto, (2) ser único por usuario, (3) invalidarse automáticamente después de su uso, y (4) generarse nuevamente en cada solicitud de recuperación. | Alta |
 | RNF-05 | Logs de movimientos críticos | El sistema debe registrar en logs todos los movimientos críticos (inicio de sesión, modificaciones, evaluaciones, pagos y cambios administrativos). | Alta |
 
+<a id="sec-rnf-2-2"></a>
 ### 2.2 Rendimiento
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
@@ -218,6 +233,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-07 | Concurrencia | El sistema debe soportar al menos 200 usuarios concurrentes sin degradación significativa del servicio. | Media |
 | RNF-08 | Tiempo de cálculo de pagos | El cálculo automático de pagos debe ejecutarse en menos de 2 segundos. | Media |
 
+<a id="sec-rnf-2-3"></a>
 ### 2.3 Disponibilidad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
@@ -225,6 +241,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-09 | Disponibilidad mensual | El sistema debe garantizar una disponibilidad mínima del 99% mensual. | Media |
 | RNF-10 | Respaldos de base de datos | El sistema debe contar con mecanismos de respaldo periódico de la base de datos. | Alta |
 
+<a id="sec-rnf-2-4"></a>
 ### 2.4 Usabilidad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
@@ -233,6 +250,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-12 | Tiempo de registro de finca | El proceso de registro de finca no debe exceder los 10 minutos en condiciones normales de uso. | Media |
 | RNF-13 | Precisión del mapa | El módulo de ubicación debe permitir seleccionar la localización mediante mapa interactivo con precisión geográfica. | Alta |
 
+<a id="sec-rnf-2-5"></a>
 ### 2.5 Mantenibilidad y Escalabilidad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
