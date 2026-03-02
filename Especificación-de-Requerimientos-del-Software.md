@@ -211,10 +211,10 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 
 ---
 <a id="sec-rnf"></a>
-## Requerimientos No Funcionales
+## Requerimientos No Funcionales [⬆️](#tabla-de-contenidos) 
 
 <a id="sec-rnf-2-1"></a>
-### 2.1 Seguridad
+### 2.1 Seguridad [⬆️](#tabla-de-contenidos)
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -225,7 +225,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-05 | Logs de movimientos críticos | El sistema debe registrar en logs todos los movimientos críticos (inicio de sesión, modificaciones, evaluaciones, pagos y cambios administrativos). | Alta |
 
 <a id="sec-rnf-2-2"></a>
-### 2.2 Rendimiento
+### 2.2 Rendimiento [⬆️](#tabla-de-contenidos)
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -234,7 +234,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-08 | Tiempo de cálculo de pagos | El cálculo automático de pagos debe ejecutarse en menos de 2 segundos. | Media |
 
 <a id="sec-rnf-2-3"></a>
-### 2.3 Disponibilidad
+### 2.3 Disponibilidad [⬆️](#tabla-de-contenidos)
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -242,7 +242,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-10 | Respaldos de base de datos | El sistema debe contar con mecanismos de respaldo periódico de la base de datos. | Alta |
 
 <a id="sec-rnf-2-4"></a>
-### 2.4 Usabilidad
+### 2.4 Usabilidad [⬆️](#tabla-de-contenidos)
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -251,7 +251,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-13 | Precisión del mapa | El módulo de ubicación debe permitir seleccionar la localización mediante mapa interactivo con precisión geográfica. | Alta |
 
 <a id="sec-rnf-2-5"></a>
-### 2.5 Mantenibilidad y Escalabilidad
+### 2.5 Mantenibilidad y Escalabilidad [⬆️](#tabla-de-contenidos)
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
