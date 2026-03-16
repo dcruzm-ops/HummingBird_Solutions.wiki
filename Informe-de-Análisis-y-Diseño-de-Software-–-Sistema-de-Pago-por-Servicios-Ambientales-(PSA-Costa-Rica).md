@@ -157,7 +157,9 @@ Además, la solución se desplegará en **Azure Students**, contemplando como m�
 
 La siguiente figura corresponde al diagrama general de arquitectura del sistema.
 
-<img width="607" height="1996" alt="Diagrama de Arquitectura por Capas PAS" src="https://github.com/user-attachments/assets/51a0c268-70df-4651-aa3e-3f40bb56e93d" />
+<a href="https://github.com/user-attachments/assets/51a0c268-70df-4651-aa3e-3f40bb56e93d">
+  <img width="607" alt="Diagrama de Arquitectura por Capas PAS" src="https://github.com/user-attachments/assets/51a0c268-70df-4651-aa3e-3f40bb56e93d" />
+</a>
 
 La siguiente figura corresponde al diagrama de despliegue en Azure.
 
