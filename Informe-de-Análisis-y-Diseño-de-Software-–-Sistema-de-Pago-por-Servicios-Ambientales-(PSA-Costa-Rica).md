@@ -1,4 +1,4 @@
-[PSA Costa Rica .png](https://github.com/dcruzm-ops/HummingBird_Solutions/blob/main/PSA%20Costa%20Rica%20.png)<a id="tabla-de-contenidos"></a>
+<a id="tabla-de-contenidos"></a>
 # Informe de Análisis y Diseño de Software – Sistema de Pago por Servicios Ambientales (PSA Costa Rica)
 
 ## Tabla de Contenidos
@@ -726,4 +726,4 @@ En esta primera versión del IAS quedan identificados los siguientes elementos p
 - Historial de pagos
 - Configuración de parámetros de pago
 - Auditoría / logs
-- Reportes[PSA Costa Rica .png](https://github.com/dcruzm-ops/HummingBird_Solutions/blob/main/PSA%20Costa%20Rica%20.png)[PSA Costa Rica .png](https://github.com/dcruzm-ops/HummingBird_Solutions/blob/main/PSA%20Costa%20Rica%20.png)
+- Reportes
