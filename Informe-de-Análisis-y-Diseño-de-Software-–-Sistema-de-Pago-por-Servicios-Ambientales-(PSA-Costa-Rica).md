@@ -1,4 +1,4 @@
-<a id="tabla-de-contenidos"></a>
+[PSA Costa Rica .png](https://github.com/dcruzm-ops/HummingBird_Solutions/blob/main/PSA%20Costa%20Rica%20.png)<a id="tabla-de-contenidos"></a>
 # Informe de Análisis y Diseño de Software – Sistema de Pago por Servicios Ambientales (PSA Costa Rica)
 
 ## Tabla de Contenidos
@@ -377,7 +377,7 @@ Se propone utilizar la fuente **Inter** como tipografía principal del sistema.
 
 La siguiente figura corresponderá al logo del sistema validado para el proyecto.
 
-![Logo PSA Costa Rica](https://drive.google.com/file/d/1F8cZVQjNrQWrAowRbAjiy-OJglv_FXdD/view?usp=sharing)
+![Logo PSA Costa Rica](PSA Costa Rica .png)
 
 **Pendiente de incorporación visual:** reemplazar esta ruta con la versión final exportada del logo preliminar aprobado por el equipo.
 
@@ -726,4 +726,4 @@ En esta primera versión del IAS quedan identificados los siguientes elementos p
 - Historial de pagos
 - Configuración de parámetros de pago
 - Auditoría / logs
-- Reportes
+- Reportes[PSA Costa Rica .png](https://github.com/dcruzm-ops/HummingBird_Solutions/blob/main/PSA%20Costa%20Rica%20.png)[PSA Costa Rica .png](https://github.com/dcruzm-ops/HummingBird_Solutions/blob/main/PSA%20Costa%20Rica%20.png)
