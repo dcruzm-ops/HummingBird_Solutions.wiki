@@ -517,18 +517,7 @@ El mapa de navegación del sistema organiza la experiencia según el rol autenti
 - Revisión de registros
 - Seguimiento de planes de pago
 
-<a id="sec-3-4-2"></a>
-#### 3.4.2 Herramientas sugeridas
-
-Para construir y mantener el mapa de navegación se recomienda el uso de herramientas como:
-
-- Figma
-- draw.io
-- Lucidchart
-- Miro
-
-<a id="sec-3-4-3"></a>
-#### 3.4.3 Ejemplo Mapa de Navegación
+Mapa de Navegación
 
 ```text
 Inicio
@@ -565,8 +554,6 @@ Después de autenticación
     └── Resumen por provincia
 ```
 
-La siguiente figura corresponderá al mapa visual de navegación.
-
 **Pendiente de incorporación visual:** construir el mapa definitivo según el flujo aprobado por rol.
 
 <a id="sec-3-5"></a>
@@ -592,8 +579,6 @@ Para el proyecto PSA Costa Rica, los wireframes deben servir como guía para:
 - Panel de administración
 - Variante en modo claro y modo oscuro
 
-Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wireframes?node-id=0-1&t=m2om1e9REqDA1VFH-1
-
 ##### Pantallas pendientes de completar en wireframes
 
 - Recuperar contraseña
@@ -605,10 +590,9 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
 - Auditoría / logs
 - Reportes
 
-<a id="sec-3-5-3"></a>
-#### 3.5.2 Ejemplo Wireframe
+El siguiente enlace corresponde a las pantallas prototipadas del sistema.
 
-La siguiente figura corresponderá a una de las pantallas prototipadas del sistema.
+Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wireframes?node-id=0-1&t=m2om1e9REqDA1VFH-1
 
 **Nota:** en esta primera versión del IAS, las capturas actuales deben entenderse como prototipos preliminares en Figma, sujetos a refinamiento visual y funcional.
 
