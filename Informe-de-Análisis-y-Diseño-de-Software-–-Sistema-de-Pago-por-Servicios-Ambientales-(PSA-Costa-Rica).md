@@ -438,7 +438,6 @@ Se propone la siguiente estructura base para la solución:
     ├── /ProcedimientosAlmacenados
     ├── /DatosSemilla
     └── /Scripts
-
 Propósito de la estructura
 
 Separar claramente presentación, servicios, lógica de negocio y persistencia.
