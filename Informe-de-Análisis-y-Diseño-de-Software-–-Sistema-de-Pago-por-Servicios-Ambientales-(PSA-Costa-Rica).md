@@ -155,11 +155,14 @@ Además, la solución se desplegará en **Azure Students**, contemplando como m�
 
 ##### 3.1.1.1 Diagrama de arquitectura
 
-La siguiente figura corresponderá al diagrama general de arquitectura del sistema.
+La siguiente figura corresponde al diagrama general de arquitectura del sistema.
 
-![Diagrama de arquitectura del sistema](ruta/a/arquitectura-psa-costa-rica.png)
+<img width="607" height="1996" alt="Diagrama de Arquitectura por Capas PAS" src="https://github.com/user-attachments/assets/51a0c268-70df-4651-aa3e-3f40bb56e93d" />
 
-**Pendiente de incorporación visual:** construir un diagrama que refleje el flujo `WebApp -> WebAPI -> AppCore -> DataAccess -> SQL Server`, así como el despliegue esperado en Azure.
+La siguiente figura corresponde al diagrama de despliegue en Azure.
+
+<img width="576" height="1033" alt="Diagrama de despliegue en Azure PAS" src="https://github.com/user-attachments/assets/c34dfdc7-1cde-4dc5-9d36-d97c7f71036c" />
+
 
 <a id="sec-3-1-2"></a>
 #### 3.1.2 Modelo de Base de Datos
@@ -705,7 +708,6 @@ En esta primera versión del IAS quedan identificados los siguientes elementos p
 
 ##### Diagramas pendientes
 
-- Diagrama de arquitectura por capas
 - Mapa de navegación visual
 
 ##### Wireframes pendientes
