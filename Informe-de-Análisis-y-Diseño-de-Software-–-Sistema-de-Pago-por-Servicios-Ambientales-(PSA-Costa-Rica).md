@@ -377,7 +377,7 @@ Se propone utilizar la fuente **Inter** como tipografía principal del sistema.
 
 La siguiente figura corresponderá al logo del sistema validado para el proyecto.
 
-![Logo PSA Costa Rica](ruta/a/logo-psa-costa-rica.png)
+![Logo PSA Costa Rica](https://drive.google.com/file/d/1F8cZVQjNrQWrAowRbAjiy-OJglv_FXdD/view?usp=sharing)
 
 **Pendiente de incorporación visual:** reemplazar esta ruta con la versión final exportada del logo preliminar aprobado por el equipo.
 
