@@ -563,12 +563,7 @@ La siguiente figura corresponderá al mapa visual de navegación.
 ### 3.5 Wireframes
 
 <a id="sec-3-5-1"></a>
-#### 3.5.1 Definición
-
-Los wireframes son representaciones visuales preliminares de la interfaz del sistema. Su propósito es mostrar distribución de componentes, jerarquía visual, navegación y elementos funcionales antes de la implementación definitiva.
-
-<a id="sec-3-5-2"></a>
-#### 3.5.2 Consideraciones
+#### 3.5.1 Consideraciones
 
 Para el proyecto PSA Costa Rica, los wireframes deben servir como guía para:
 
@@ -578,9 +573,7 @@ Para el proyecto PSA Costa Rica, los wireframes deben servir como guía para:
 - Confirmar estructura de formularios, tablas, tarjetas y paneles
 - Mantener consistencia entre modo claro y modo oscuro
 
-Además, los wireframes deberán cubrir no solo las pantallas ya prototipadas, sino también aquellas necesarias para completar el MVP funcional.
-
-##### Pantallas ya identificadas en prototipos preliminares
+##### Pantallas identificadas en prototipos preliminares
 
 - Inicio de sesión
 - Registro de usuario
@@ -588,6 +581,8 @@ Además, los wireframes deberán cubrir no solo las pantallas ya prototipadas, s
 - Panel de ingeniero forestal
 - Panel de administración
 - Variante en modo claro y modo oscuro
+
+Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wireframes?node-id=0-1&t=m2om1e9REqDA1VFH-1
 
 ##### Pantallas pendientes de completar en wireframes
 
