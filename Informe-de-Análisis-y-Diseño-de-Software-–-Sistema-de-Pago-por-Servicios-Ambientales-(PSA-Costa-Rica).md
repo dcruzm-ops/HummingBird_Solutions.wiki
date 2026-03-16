@@ -377,7 +377,7 @@ Se propone utilizar la fuente **Inter** como tipografía principal del sistema.
 
 La siguiente figura corresponderá al logo del sistema validado para el proyecto.
 
-![Logo PSA Costa Rica]([HummingBird_Solutions](HummingBird_Solutions/tree/main/PSACosta Rica.png)
+![Logo PSA Costa Rica]([HummingBird_Solutions](PSA%20Costa%20Rica%20.png)
 
 **Pendiente de incorporación visual:** reemplazar esta ruta con la versión final exportada del logo preliminar aprobado por el equipo.
 
