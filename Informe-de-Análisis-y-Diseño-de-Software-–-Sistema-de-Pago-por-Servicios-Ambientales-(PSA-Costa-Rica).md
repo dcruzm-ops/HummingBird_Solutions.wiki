@@ -234,8 +234,6 @@ La siguiente figura corresponderá al modelo de base de datos del sistema.
 <img width="2082" height="2271" alt="Digrama de Base de Datos" src="https://github.com/user-attachments/assets/62561108-9bdd-41c1-b559-a5ac956ba14b" />
 
 
-**Pendiente de incorporación visual:** construir el diagrama entidad-relación formal a partir de las tablas finales validadas.
-
 <a id="sec-3-1-3"></a>
 #### 3.1.3 Modelo de Objetos
 
