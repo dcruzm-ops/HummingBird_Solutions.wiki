@@ -708,7 +708,6 @@ En esta primera versión del IAS quedan identificados los siguientes elementos p
 ##### Diagramas pendientes
 
 - Diagrama de arquitectura por capas
-- Diagrama entidad-relación formal
 - Diagrama de clases del dominio
 - Mapa de navegación visual
 
