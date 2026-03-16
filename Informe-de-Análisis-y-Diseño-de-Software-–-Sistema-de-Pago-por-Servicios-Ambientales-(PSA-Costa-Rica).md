@@ -163,7 +163,9 @@ La siguiente figura corresponde al diagrama general de arquitectura del sistema.
 
 La siguiente figura corresponde al diagrama de despliegue en Azure.
 
-<img width="576" height="1033" alt="Diagrama de despliegue en Azure PAS" src="https://github.com/user-attachments/assets/c34dfdc7-1cde-4dc5-9d36-d97c7f71036c" />
+<a href="https://github.com/user-attachments/assets/c34dfdc7-1cde-4dc5-9d36-d97c7f71036c">
+  <img width="576" alt="Diagrama de despliegue en Azure PAS" src="https://github.com/user-attachments/assets/c34dfdc7-1cde-4dc5-9d36-d97c7f71036c" />
+</a>
 
 
 <a id="sec-3-1-2"></a>
@@ -235,7 +237,9 @@ Inicialmente se contempló la tabla **TransaccionesPago**, pero para el MVP se a
 
 La siguiente figura corresponderá al modelo de base de datos del sistema.
 
-<img width="2082" height="2271" alt="Model Entidad-Relacion MER" src="https://github.com/user-attachments/assets/62561108-9bdd-41c1-b559-a5ac956ba14b" />
+<a href="https://github.com/user-attachments/assets/62561108-9bdd-41c1-b559-a5ac956ba14b">
+  <img width="2082" alt="Model Entidad-Relacion MER" src="https://github.com/user-attachments/assets/62561108-9bdd-41c1-b559-a5ac956ba14b" />
+</a>
 
 
 <a id="sec-3-1-3"></a>
@@ -281,7 +285,9 @@ El modelo de objetos debe representar las entidades del dominio sin mezclar clas
 
 La siguiente figura corresponde al modelo de objetos del sistema.
 
-<img width="4463" height="5053" alt="Propuesta Diagrama de Clases PAS" src="https://github.com/user-attachments/assets/02daed9b-743f-4233-b225-aff3194d366c" />
+<a href="https://github.com/user-attachments/assets/02daed9b-743f-4233-b225-aff3194d366c">
+  <img width="4463" alt="Propuesta Diagrama de Clases PAS" src="https://github.com/user-attachments/assets/02daed9b-743f-4233-b225-aff3194d366c" />
+</a>
 
 
 ---
@@ -381,8 +387,9 @@ Se propone utilizar la fuente **Inter** como tipografía principal del sistema.
 La siguiente figura corresponderá al logo del sistema validado para el proyecto.
 
 
-<img width="1024" height="1024" alt="PSA Costa Rica " src="https://github.com/user-attachments/assets/d228adf9-6958-4b7a-832f-979922991a45" />
-
+<a href="https://github.com/user-attachments/assets/d228adf9-6958-4b7a-832f-979922991a45">
+  <img width="1024" alt="PSA Costa Rica " src="https://github.com/user-attachments/assets/d228adf9-6958-4b7a-832f-979922991a45" />
+</a>
 
 ---
 
