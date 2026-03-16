@@ -596,7 +596,7 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
 - Reportes
 
 <a id="sec-3-5-3"></a>
-#### 3.5.3 Ejemplo Wireframe
+#### 3.5.2 Ejemplo Wireframe
 
 La siguiente figura corresponderá a una de las pantallas prototipadas del sistema.
 
