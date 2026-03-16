@@ -578,9 +578,6 @@ Para el proyecto PSA Costa Rica, los wireframes deben servir como guía para:
 - Panel de ingeniero forestal
 - Panel de administración
 - Variante en modo claro y modo oscuro
-
-##### Pantallas pendientes de completar en wireframes
-
 - Recuperar contraseña
 - Registro de finca
 - Detalle de finca
@@ -702,14 +699,3 @@ En esta primera versión del IAS quedan identificados los siguientes elementos p
 ##### Diagramas pendientes
 
 - Mapa de navegación visual
-
-##### Wireframes pendientes
-
-- Recuperación de contraseña
-- Registro de finca
-- Detalle de finca
-- Formulario de evaluación técnica
-- Historial de pagos
-- Configuración de parámetros de pago
-- Auditoría / logs
-- Reportes

@@ -33,17 +33,17 @@ Este documento define la **Especificación de Requerimientos de Software (ERS)**
 
 ---
 <a id="sec-2"></a>
-# 2. Propósito [⬆️](#tabla-de-contenidos)
+# 2. Propósito
 Definir de forma clara y verificable:
 - **Qué** debe hacer el sistema (requerimientos funcionales).
 - **Bajo qué condiciones** de calidad debe operar (requerimientos no funcionales).
 - Los límites del sistema, para alinear el desarrollo y la validación del **MVP**.
 
 <a id="sec-3"></a>
-# 3. Ámbito del Sistema [⬆️](#tabla-de-contenidos)
+# 3. Ámbito del Sistema
 
 <a id="sec-3-1"></a>
-## 3.1. Descripción de la industria y del cliente [⬆️](#tabla-de-contenidos)
+## 3.1. Descripción de la industria y del cliente
 El sistema está orientado a un contexto de **gestión de fincas** donde se requiere:
 - Registro digital estructurado de propiedades.
 - Evaluación técnica en campo o por revisión documental.
@@ -52,7 +52,7 @@ El sistema está orientado a un contexto de **gestión de fincas** donde se requ
 - Evidencia y trazabilidad para control interno (auditoría).
 
 <a id="sec-3-2"></a>
-## 3.2. Problema a resolver [⬆️](#tabla-de-contenidos)
+## 3.2. Problema a resolver
 El proceso actual (manual o disperso) dificulta:
 - Mantener consistencia y evidencia sobre cambios a información de fincas.
 - Transparencia entre datos reportados por el dueño vs. ajustes técnicos del ingeniero.
@@ -60,20 +60,20 @@ El proceso actual (manual o disperso) dificulta:
 - Seguimiento fiable de pagos, atrasos y reportes por rol.
 
 <a id="sec-3-3"></a>
-## 3.3. Objetivos primarios [⬆️](#tabla-de-contenidos)
+## 3.3. Objetivos primarios
 1. Permitir que el **Dueño** registre una finca con ubicación y características requeridas.
 2. Permitir que el **Ingeniero Forestal** evalúe, ajuste información y decida si califica.
 3. Calcular pagos bajo reglas claras y configurables por **Administrador**, con desglose.
 4. Mantener trazabilidad (logs/auditoría) de acciones críticas y cambios.
 
 <a id="sec-3-4"></a>
-## 3.4. Objetivos secundarios [⬆️](#tabla-de-contenidos)
+## 3.4. Objetivos secundarios
 - Mejorar la experiencia de usuario reduciendo el tiempo de registro y simplificando flujos.
 - Proveer reportes mensuales/anuales por rol.
 - Asegurar disponibilidad y respaldos periódicos para continuidad operativa.
 
 <a id="sec-3-5"></a>
-## 3.5. Restricciones o limitaciones del sistema [⬆️](#tabla-de-contenidos)
+## 3.5. Restricciones o limitaciones del sistema
 - El sistema **no valida automáticamente** que una cuenta bancaria pertenezca al dueño: requiere **validación humana** antes de habilitar pagos.
 - Los parámetros de pago deben ser **modificables dinámicamente** por el Administrador sin recompilar el sistema.
 - Los cambios a parámetros **no deben afectar retroactivamente** transacciones ya registradas (solo cálculos futuros).
@@ -81,7 +81,7 @@ El proceso actual (manual o disperso) dificulta:
 
 ---
 <a id="sec-4"></a>
-## 4. Definiciones o Acrónimos [⬆️](#tabla-de-contenidos)
+## 4. Definiciones o Acrónimos
 - **ERS:** Especificación de Requerimientos de Software.
 - **MVP:** Minimum Viable Product (entrega mínima funcional).
 - **RF:** Requerimiento Funcional.
@@ -92,13 +92,13 @@ El proceso actual (manual o disperso) dificulta:
 
 ---
 <a id="sec-5"></a>
-## 5. Referencias [⬆️](#tabla-de-contenidos)
+## 5. Referencias
 - Sesiones 1 y 2 de Requerimientos del Sistema junto a los profesores del Curso Proyecto 2
 - Reuniones internas de equipo para consolidacion de requerimientos
 
 ---
 <a id="sec-6"></a>
-## 6. Perspectiva del Producto [⬆️](#tabla-de-contenidos)
+## 6. Perspectiva del Producto
 Aplicación web multi-rol:
 - **Dueño de finca:** registra fincas, consulta estado, pagos e histórico.
 - **Ingeniero Forestal:** gestiona evaluaciones, ajusta datos y emite decisión técnica.
@@ -106,10 +106,10 @@ Aplicación web multi-rol:
 
 ---
 <a id="sec-6-1"></a>
-## 6.1. Requerimientos [⬆️](#tabla-de-contenidos)
+## 6.1. Requerimientos
 
 <a id="sec-6-1-1"></a>
-### 6.1.1. Módulo: Usuarios, Roles y Autenticación [⬆️](#tabla-de-contenidos)
+### 6.1.1. Módulo: Usuarios, Roles y Autenticación
 
 **Descripción**  
 Gestiona registro, inicio de sesión, recuperación de contraseña con token y control de acceso por roles.
@@ -125,13 +125,37 @@ Gestiona registro, inicio de sesión, recuperación de contraseña con token y c
 | RF-AUT-05 | Reglas del token | El token debe ser único por usuario, regenerarse en cada solicitud e invalidarse automáticamente al ser usado. | Alta |
 | RF-AUT-06 | Validez del token | El token debe tener una validez máxima de **1 minuto**. | Alta |
 
-**Seguridad del Módulo**  
-- RNF-01, RNF-02, RNF-03, RNF-04, RNF-05 aplican directamente a este módulo.
+**Relación con Requerimientos No Funcionales de Seguridad**
+
+Los siguientes requerimientos no funcionales de seguridad aplican directamente a este módulo y se implementan de la siguiente forma:
+
+- **RNF-01 – Hashing de contraseñas**  
+  - Aplica a `RF-AUT-01` y `RF-AUT-02`.  
+  - Toda contraseña capturada en los flujos de registro e inicio de sesión se almacena únicamente en forma de hash utilizando un algoritmo seguro (por ejemplo, bcrypt, Argon2), nunca en texto plano.  
+  - Las validaciones de acceso se realizan comparando el hash calculado sobre la contraseña ingresada contra el hash almacenado.
+
+- **RNF-02 – Control de acceso por roles**  
+  - Aplica principalmente a `RF-AUT-02` y `RF-AUT03`.  
+  - Una vez autenticado el usuario, el módulo emite una sesión/identidad asociada a uno o varios roles (Dueño, Ingeniero Forestal, Administrador).  
+  - El módulo de autenticación expone esta información de rol para que el resto de módulos solo permitan acceso a pantallas y operaciones autorizadas según rol (por ejemplo, configuración de parámetros de pago solo visible para Administrador).
+
+- **RNF-03 – Comunicación segura**  
+  - Aplica a todos los flujos de este módulo (`RF-AUT-01` a `RF-AUT-06`).  
+  - El envío de credenciales (correo y contraseña), generación/verificación de tokens y actualización de contraseñas se realiza exclusivamente sobre conexiones HTTPS, evitando el envío de datos sensibles sin cifrado en tránsito.
+
+- **RNF-04 – Política de token de recuperación**  
+  - Aplica directamente a `RF-AUT-04`, `RF-AUT-05` y `RF-AUT-06`.  
+  - El módulo de recuperación de contraseña debe generar tokens de un solo uso, únicos por usuario, con validez máxima de 1 minuto, que se invalidan automáticamente al ser utilizados o al solicitar un nuevo token.  
+  - Estos tokens se vinculan al usuario y a la solicitud de recuperación correspondiente, evitando reutilización o ataques de fuerza bruta sobre enlaces antiguos.
+
+- **RNF-05 – Logs de movimientos críticos**  
+  - Aplica a las operaciones críticas del módulo: intentos de inicio de sesión (exitosos y fallidos), cambio de contraseña, generación y uso de tokens de recuperación, creación y desactivación de usuarios.  
+  - Cada una de estas acciones debe registrarse en los logs/auditoría con información mínima de quién (usuario), qué (acción), cuándo (fecha/hora) y desde dónde (IP/dispositivo cuando sea posible), alimentando el módulo de Reportes, Trazabilidad y Auditoría.
 
 ---
 
 <a id="sec-6-1-2"></a>
-### 6.1.2. Módulo: Registro de Fincas (Propiedades) [⬆️](#tabla-de-contenidos)
+### 6.1.2. Módulo: Registro de Fincas (Propiedades)
 
 **Descripción**  
 Permite al Dueño registrar una finca con ubicación, evidencia y características base para evaluación y cálculo.
@@ -149,7 +173,7 @@ Permite al Dueño registrar una finca con ubicación, evidencia y característic
 ---
 
 <a id="sec-6-1-3"></a>
-### 6.1.3. Módulo: Visitas Técnicas y Evaluación (Ingeniero Forestal) [⬆️](#tabla-de-contenidos)
+### 6.1.3. Módulo: Visitas Técnicas y Evaluación (Ingeniero Forestal)
 
 **Descripción**  
 Permite al Ingeniero gestionar el pipeline de evaluación, ajustar datos de la finca, dejar observaciones y emitir decisión califica/no califica.
@@ -170,10 +194,40 @@ Permite al Ingeniero gestionar el pipeline de evaluación, ajustar datos de la f
 ---
 
 <a id="sec-6-1-4"></a>
-### 6.1.4. Módulo: Pagos, Parámetros y Plan de Pagos [⬆️](#tabla-de-contenidos)
+### 6.1.4. Módulo: Pagos, Parámetros y Plan de Pagos
 
 **Descripción**  
 Define el cálculo de pago mensual, parametrización por admin y generación/seguimiento de plan anual.
+
+**Reglas de Cálculo del Pago**
+
+Para este módulo se aplican las siguientes reglas de negocio para el cálculo del pago:
+
+- **Fórmula general de cálculo**  
+  - El pago mensual para una finca aprobada se calcula como:  
+    - **Pago mensual = Hectáreas × Precio base por hectárea × (1 + Ajuste total)**  
+  - Las hectáreas utilizadas en el cálculo corresponden a las hectáreas **aprobadas** y, en caso de existir, ajustadas por el Ingeniero en el módulo de Visitas Técnicas y Evaluación.
+
+- **Uso de hectáreas y precio base por hectárea**  
+  - El **precio base por hectárea** es un parámetro configurable por el Administrador (`RF-PAG-01` y `RF-PAG-06`).  
+  - El sistema multiplica las hectáreas aprobadas de la finca por el precio base por hectárea para obtener el **pago base mensual**, antes de aplicar ajustes porcentuales.
+
+- **Aplicación de porcentajes de ajuste**  
+  - Sobre el pago base se aplica un **Ajuste total**, calculado como la suma de los porcentajes de ajuste configurados para factores como:
+    - Vegetación (tipo/cobertura).
+    - Presencia y calidad de recursos hídricos.
+    - Pendiente del terreno.
+    - Otros factores definidos por la organización (por ejemplo, conservación, accesibilidad, etc.).  
+  - Cada factor se configura como un porcentaje positivo o negativo y el sistema calcula el Ajuste total como la suma de todos los porcentajes activos para la finca (`RF-PAG-02`).
+
+- **Tope máximo de ajuste**  
+  - El **Ajuste total** está sujeto a un **tope máximo** definido por la regla de negocio (`RF-PAG-03`).  
+  - Esto implica que, aunque la suma de porcentajes individuales exceda el tope permitido (en valor absoluto), el sistema debe limitar el Ajuste total a ese valor máximo (por ejemplo, no más de +30% de aumento ni más de -20% de disminución, según lo que se defina).
+
+- **No retroactividad de cambios de parámetros**  
+  - Los parámetros configurables (precio base por hectárea, porcentajes de ajuste y topes máximos) pueden modificarse dinámicamente por el Administrador (`RF-PAG-06`).  
+  - Sin embargo, **los cambios en estos parámetros solo se aplican a cálculos futuros** de pagos.  
+  - Los pagos ya registrados en el sistema (transacciones generadas previamente y asociadas a `RF-PAG-05` y `RF-PAG-07`) **no se recalculan ni se modifican**, cumpliendo con la regla de no retroactividad.
 
 **Especificación de Requerimientos**
 
@@ -194,7 +248,7 @@ Define el cálculo de pago mensual, parametrización por admin y generación/seg
 ---
 
 <a id="sec-6-1-5"></a>
-### 6.1.5. Módulo: Reportes, Trazabilidad y Auditoría [⬆️](#tabla-de-contenidos)
+### 6.1.5. Módulo: Reportes, Trazabilidad y Auditoría
 
 **Descripción**  
 Permite consulta de información por rol y garantiza trazabilidad mediante logs/auditoría.
@@ -211,10 +265,10 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 
 ---
 <a id="sec-rnf"></a>
-## Requerimientos No Funcionales [⬆️](#tabla-de-contenidos) 
+## Requerimientos No Funcionales 
 
 <a id="sec-rnf-2-1"></a>
-### 2.1 Seguridad [⬆️](#tabla-de-contenidos)
+### 2.1 Seguridad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -225,7 +279,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-05 | Logs de movimientos críticos | El sistema debe registrar en logs todos los movimientos críticos (inicio de sesión, modificaciones, evaluaciones, pagos y cambios administrativos). | Alta |
 
 <a id="sec-rnf-2-2"></a>
-### 2.2 Rendimiento [⬆️](#tabla-de-contenidos)
+### 2.2 Rendimiento
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -234,7 +288,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-08 | Tiempo de cálculo de pagos | El cálculo automático de pagos debe ejecutarse en menos de 2 segundos. | Media |
 
 <a id="sec-rnf-2-3"></a>
-### 2.3 Disponibilidad [⬆️](#tabla-de-contenidos)
+### 2.3 Disponibilidad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -242,7 +296,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-10 | Respaldos de base de datos | El sistema debe contar con mecanismos de respaldo periódico de la base de datos. | Alta |
 
 <a id="sec-rnf-2-4"></a>
-### 2.4 Usabilidad [⬆️](#tabla-de-contenidos)
+### 2.4 Usabilidad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
@@ -251,7 +305,7 @@ Permite consulta de información por rol y garantiza trazabilidad mediante logs/
 | RNF-13 | Precisión del mapa | El módulo de ubicación debe permitir seleccionar la localización mediante mapa interactivo con precisión geográfica. | Alta |
 
 <a id="sec-rnf-2-5"></a>
-### 2.5 Mantenibilidad y Escalabilidad [⬆️](#tabla-de-contenidos)
+### 2.5 Mantenibilidad y Escalabilidad
 
 | Código | Requerimiento | Descripción Técnica | Prioridad |
 |---|---|---|---|
