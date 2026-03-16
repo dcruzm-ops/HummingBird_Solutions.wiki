@@ -274,11 +274,10 @@ El modelo de objetos debe representar las entidades del dominio sin mezclar clas
 
 ##### 3.1.3.1 Diagrama de clases
 
-La siguiente figura corresponderá al modelo de objetos del sistema.
+La siguiente figura corresponde al modelo de objetos del sistema.
 
-![Diagrama de clases](ruta/a/modelo-objetos-psa-costa-rica.png)
+<img width="4463" height="5053" alt="Propuesta Diagrama de Clases PAS" src="https://github.com/user-attachments/assets/02daed9b-743f-4233-b225-aff3194d366c" />
 
-**Pendiente de incorporación visual:** construir el diagrama UML del dominio usando únicamente las entidades del negocio y sus relaciones principales.
 
 ---
 
