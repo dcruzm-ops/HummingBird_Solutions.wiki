@@ -473,88 +473,77 @@ Las siguientes convenciones deberán aplicarse en todo el proyecto:
 - Las reglas configurables de pagos deben poder cambiar sin recompilar el sistema.
 - Las transacciones históricas o cuotas ya definidas no deben afectarse retroactivamente por cambios de configuración futuros.
 
-<a id="sec-3-4"></a>
-### 3.4 Mapa de Navegación
+<a id="sec-3-4-3"></a>
 
-<a id="sec-3-4-1"></a>
-#### 3.4.1 Descripción
+#### 3.4.3 Mapa de Navegación Visual
 
-El mapa de navegación del sistema organiza la experiencia según el rol autenticado del usuario. El ingreso al sistema se realiza por una entrada común, a partir de la cual se redirige al panel correspondiente.
+```mermaid
+flowchart TD
+    A[Inicio] --> B[Iniciar sesión]
+    A --> C[Registrarse]
+    A --> D[Recuperar contraseña]
+    D --> E[Validar token]
+    E --> F[Restablecer contraseña]
 
-##### Entradas comunes
+    B --> G{Rol autenticado}
 
-- Inicio de sesión
-- Registro de usuario
-- Recuperación de contraseña
+    G --> H[Dueño de Finca]
+    G --> I[Ingeniero Forestal]
+    G --> J[Administrador]
 
-##### Navegación por rol
+    H --> H1[Dashboard Dueño]
+    H1 --> H2[Registrar finca]
+    H1 --> H3[Mis fincas]
+    H1 --> H4[Notificaciones]
+    H1 --> H5[Cerrar sesión]
 
-**Propietario**
-- Panel de propietario
-- Registrar nueva propiedad
-- Mis propiedades
-- Detalle de finca
-- Historial de pagos
-- Estado de cuotas
-- Gestión de cuenta bancaria
-- Notificaciones
+    H3 --> H6[Detalle de finca]
+    H6 --> H7[Datos generales]
+    H6 --> H8[Ubicación en mapa]
+    H6 --> H9[Características]
+    H6 --> H10[Evidencias]
+    H6 --> H11[Estado de evaluación]
+    H6 --> H12[Historial de pagos]
+    H6 --> H13[Plan anual y cuotas]
+    H6 --> H14[Cuenta bancaria]
+    H14 --> H15[Registrar o actualizar cuenta]
 
-**Ingeniero Forestal**
-- Panel de ingeniero forestal
-- Visitas pendientes
-- Detalle de finca
-- Formulario de evaluación técnica
-- Evidencias de evaluación
-- Reportes del ingeniero
-- Historial de evaluaciones
+    I --> I1[Dashboard Ingeniero]
+    I1 --> I2[Fincas registradas o pendientes]
+    I1 --> I3[Evaluaciones en proceso]
+    I1 --> I4[Historial de evaluaciones]
+    I1 --> I5[Reportes]
+    I1 --> I6[Cerrar sesión]
 
-**Administrador**
-- Panel de administración
-- Gestión de usuarios
-- Configuración de parámetros de pago
-- Reportes generales
-- Auditoría / logs
-- Revisión de registros
-- Seguimiento de planes de pago
+    I2 --> I7[Detalle de finca]
+    I7 --> I8[Evidencias del dueño]
+    I7 --> I9[Nueva evaluación técnica]
+    I9 --> I10[Registrar fecha de visita]
+    I9 --> I11[Ajustar datos]
+    I9 --> I12[Observaciones]
+    I9 --> I13[Adjuntar evidencia técnica]
+    I9 --> I14[Emitir decisión]
+    I14 --> I15[Califica]
+    I14 --> I16[No califica]
 
-Mapa de Navegación
+    J --> J1[Dashboard Administrador]
+    J1 --> J2[Gestión de usuarios]
+    J1 --> J3[Parámetros de pago]
+    J1 --> J4[Validación de cuentas bancarias]
+    J1 --> J5[Planes de pago]
+    J1 --> J6[Reportes generales]
+    J1 --> J7[Auditoría y logs]
+    J1 --> J8[Cerrar sesión]
 
-```text
-Inicio
-├── Iniciar sesión
-├── Registrarse
-└── Recuperar contraseña
+    J3 --> J9[Precio base por hectárea]
+    J3 --> J10[Ajustes porcentuales]
+    J3 --> J11[Tope de ajuste]
+    J3 --> J12[Versionado de configuración]
 
-Después de autenticación
-├── Propietario
-│   ├── Panel principal
-│   ├── Registrar finca
-│   ├── Mis propiedades
-│   ├── Detalle de finca
-│   ├── Historial de pagos
-│   ├── Cuenta bancaria
-│   └── Notificaciones
-│
-├── Ingeniero Forestal
-│   ├── Panel principal
-│   ├── Visitas pendientes
-│   ├── Agenda del día
-│   ├── Detalle de finca
-│   ├── Evaluación técnica
-│   ├── Evidencias
-│   └── Reportes
-│
-└── Administrador
-    ├── Panel principal
-    ├── Gestionar usuarios
-    ├── Configuración de pagos
-    ├── Reportes
-    ├── Auditoría
-    ├── Revisiones pendientes
-    └── Resumen por provincia
-```
-
-**Pendiente de incorporación visual:** construir el mapa definitivo según el flujo aprobado por rol.
+    J5 --> J13[Detalle del plan]
+    J13 --> J14[Cuotas mensuales]
+    J13 --> J15[Estado de pago]
+    J13 --> J16[Atrasos acumulados]
 
 <a id="sec-3-5"></a>
 ### 3.5 Wireframes
