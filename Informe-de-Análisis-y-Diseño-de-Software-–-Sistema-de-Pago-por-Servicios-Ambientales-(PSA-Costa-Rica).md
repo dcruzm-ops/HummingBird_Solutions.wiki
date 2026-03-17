@@ -22,8 +22,7 @@
     - [3.3.2 Convenciones Generales](#sec-3-3-2)
   - [3.4 Mapa de Navegación](#sec-3-4)
     - [3.4.1 Descripción](#sec-3-4-1)
-    - [3.4.2 Herramientas sugeridas](#sec-3-4-2)
-    - [3.4.3 Ejemplo Mapa de Navegación](#sec-3-4-3)
+    - [3.4.2 Representación del Mapa de Navegación](#sec-3-4-3)
   - [3.5 Wireframes](#sec-3-5)
     - [3.5.1 Definición](#sec-3-5-1)
     - [3.5.2 Consideraciones](#sec-3-5-2)
@@ -475,75 +474,131 @@ Las siguientes convenciones deberán aplicarse en todo el proyecto:
 
 <a id="sec-3-4-3"></a>
 
-#### 3.4.3 Mapa de Navegación Visual
+<a id="sec-3-4"></a>
+### 3.4 Mapa de Navegación
 
-```mermaid
-flowchart TD
-    A[Inicio] --> B[Iniciar sesión]
-    A --> C[Registrarse]
-    A --> D[Recuperar contraseña]
-    D --> E[Validar token]
-    E --> F[Restablecer contraseña]
+<a id="sec-3-4-1"></a>
+#### 3.4.1 Descripción
 
-    B --> G{Rol autenticado}
+El mapa de navegación del sistema **PSA Costa Rica** organiza la experiencia del usuario a partir de una **entrada común de autenticación** y una **redirección automática según el rol autenticado**. Esta estructura responde al enfoque multirol definido en el ERS, donde el sistema contempla tres perfiles principales:
 
-    G --> H[Dueño de Finca]
-    G --> I[Ingeniero Forestal]
-    G --> J[Administrador]
+- **Dueño de finca**
+- **Ingeniero Forestal**
+- **Administrador**
 
-    H --> H1[Dashboard Dueño]
-    H1 --> H2[Registrar finca]
-    H1 --> H3[Mis fincas]
-    H1 --> H4[Notificaciones]
-    H1 --> H5[Cerrar sesión]
+La navegación del sistema se estructura en tres niveles principales:
 
-    H3 --> H6[Detalle de finca]
-    H6 --> H7[Datos generales]
-    H6 --> H8[Ubicación en mapa]
-    H6 --> H9[Características]
-    H6 --> H10[Evidencias]
-    H6 --> H11[Estado de evaluación]
-    H6 --> H12[Historial de pagos]
-    H6 --> H13[Plan anual y cuotas]
-    H6 --> H14[Cuenta bancaria]
-    H14 --> H15[Registrar o actualizar cuenta]
+1. **Pantallas públicas de acceso**
+   - Inicio de sesión
+   - Registro de usuario
+   - Recuperación de contraseña
+   - Restablecimiento de contraseña mediante token
 
-    I --> I1[Dashboard Ingeniero]
-    I1 --> I2[Fincas registradas o pendientes]
-    I1 --> I3[Evaluaciones en proceso]
-    I1 --> I4[Historial de evaluaciones]
-    I1 --> I5[Reportes]
-    I1 --> I6[Cerrar sesión]
+2. **Pantallas base por rol**
+   - Dashboard del Dueño
+   - Dashboard del Ingeniero Forestal
+   - Dashboard del Administrador
 
-    I2 --> I7[Detalle de finca]
-    I7 --> I8[Evidencias del dueño]
-    I7 --> I9[Nueva evaluación técnica]
-    I9 --> I10[Registrar fecha de visita]
-    I9 --> I11[Ajustar datos]
-    I9 --> I12[Observaciones]
-    I9 --> I13[Adjuntar evidencia técnica]
-    I9 --> I14[Emitir decisión]
-    I14 --> I15[Califica]
-    I14 --> I16[No califica]
+3. **Pantallas operativas por módulo**
+   - Registro y consulta de fincas
+   - Evaluación técnica
+   - Parametrización de pagos
+   - Gestión de planes y cuotas
+   - Reportes
+   - Auditoría y trazabilidad
 
-    J --> J1[Dashboard Administrador]
-    J1 --> J2[Gestión de usuarios]
-    J1 --> J3[Parámetros de pago]
-    J1 --> J4[Validación de cuentas bancarias]
-    J1 --> J5[Planes de pago]
-    J1 --> J6[Reportes generales]
-    J1 --> J7[Auditoría y logs]
-    J1 --> J8[Cerrar sesión]
+La propuesta de navegación busca mantener los siguientes principios:
 
-    J3 --> J9[Precio base por hectárea]
-    J3 --> J10[Ajustes porcentuales]
-    J3 --> J11[Tope de ajuste]
-    J3 --> J12[Versionado de configuración]
+- Un único punto de entrada para todos los usuarios.
+- Acceso restringido según el rol autenticado.
+- Navegación clara desde paneles principales hacia listados, formularios y pantallas de detalle.
+- Separación funcional entre procesos del Dueño, del Ingeniero Forestal y del Administrador.
+- Coherencia con los wireframes preliminares elaborados para autenticación, dashboards, registro de finca, evaluación técnica, cálculo de pagos y auditoría.
 
-    J5 --> J13[Detalle del plan]
-    J13 --> J14[Cuotas mensuales]
-    J13 --> J15[Estado de pago]
-    J13 --> J16[Atrasos acumulados]
+Además, el sistema debe mantener consistencia entre sus variantes de **modo claro** y **modo oscuro**, sin que esto implique rutas de navegación distintas, ya que ambas corresponden a la misma estructura funcional.
+
+<a id="sec-3-4-2"></a>
+#### 3.4.2 Mapa de Navegación Visual
+
+El siguiente esquema representa la estructura de navegación propuesta para el MVP del sistema PSA Costa Rica.
+
+```text
+Inicio
+├── Iniciar sesión
+├── Registrarse
+└── Recuperar contraseña
+    └── Restablecer contraseña con token
+
+Después de autenticación
+├── Dueño de Finca
+│   ├── Dashboard principal
+│   ├── Registrar finca
+│   ├── Mis fincas
+│   │   └── Detalle de finca
+│   │       ├── Datos generales
+│   │       ├── Ubicación en mapa
+│   │       ├── Características de la finca
+│   │       ├── Evidencias
+│   │       ├── Estado de evaluación
+│   │       ├── Historial de pagos
+│   │       ├── Plan anual y cuotas
+│   │       └── Cuenta bancaria
+│   │           └── Registrar o actualizar cuenta bancaria
+│   ├── Notificaciones
+│   └── Cerrar sesión
+│
+├── Ingeniero Forestal
+│   ├── Dashboard principal
+│   ├── Fincas registradas o pendientes
+│   │   └── Detalle de finca
+│   │       ├── Información general de la finca
+│   │       ├── Evidencias del dueño
+│   │       └── Nueva evaluación técnica
+│   │           ├── Registrar fecha de visita
+│   │           ├── Ajustar datos técnicos
+│   │           ├── Registrar observaciones
+│   │           ├── Adjuntar evidencia técnica
+│   │           └── Emitir decisión técnica
+│   │               ├── Califica
+│   │               └── No califica
+│   ├── Evaluaciones en proceso
+│   ├── Historial de evaluaciones
+│   ├── Reportes del ingeniero
+│   └── Cerrar sesión
+│
+└── Administrador
+    ├── Dashboard principal
+    ├── Gestión de usuarios
+    ├── Parámetros de pago
+    │   ├── Precio base por hectárea
+    │   ├── Ajustes porcentuales
+    │   ├── Tope de ajuste
+    │   └── Versionado de configuración
+    ├── Validación de cuentas bancarias
+    ├── Planes de pago
+    │   └── Detalle del plan
+    │       ├── Cuotas mensuales
+    │       ├── Estado de pago
+    │       └── Atrasos acumulados
+    ├── Reportes generales
+    ├── Auditoría y logs
+    └── Cerrar sesión
+```
+
+La siguiente figura corresponderá al diagrama visual definitivo del mapa de navegación del sistema.
+<a href="https://github.com/user-attachments/assets/a7494e66-903d-4ed6-bc13-036ea6f345e3">
+  <img width="10256" alt="Mapa de Navegacion - PSA Costa Rica por Hummingbird Solutions" src="https://github.com/user-attachments/assets/a7494e66-903d-4ed6-bc13-036ea6f345e3" />
+</a>
+
+
+
+##### Consideraciones del mapa propuesto
+
+- El **Dueño de finca** concentra su experiencia en el registro de propiedades, consulta del estado de evaluación, visualización de pagos y gestión de cuenta bancaria.
+- El **Ingeniero Forestal** concentra su experiencia en la revisión técnica, ajuste de información, adjunto de evidencia, seguimiento del estado de evaluación y emisión de la decisión técnica.
+- El **Administrador** concentra su experiencia en la parametrización del sistema, gestión de usuarios, validación de cuentas bancarias, seguimiento de planes de pago y consulta de auditoría.
+- Las variantes de interfaz en modo claro y modo oscuro no alteran la lógica de navegación, únicamente la presentación visual.
+- Este mapa corresponde al flujo funcional esperado para el **MVP** y podrá refinarse conforme se consoliden los wireframes finales y las decisiones de implementación.
 
 <a id="sec-3-5"></a>
 ### 3.5 Wireframes
