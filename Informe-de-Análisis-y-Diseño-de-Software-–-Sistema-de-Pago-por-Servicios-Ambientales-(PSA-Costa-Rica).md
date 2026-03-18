@@ -755,10 +755,4 @@ Las vistas del sistema deben construirse con estructura semántica y foco en acc
 ## 4. Anexos
 
 <a id="sec-4-1"></a>
-### 4.1 Recursos visuales y elementos pendientes
 
-En esta primera versión del IAS quedan identificados los siguientes elementos pendientes de incorporación o refinamiento:
-
-##### Diagramas pendientes
-
-- Mapa de navegación visual
