@@ -177,7 +177,7 @@ Objetos/DTOs de negocio más relevantes en la versión final:
  
 ##### 3.1.3.1 Diagrama de clases
  
-[Insertar diagrama de clases aquí]
+<img width="900" height="350" alt="clases" src="https://github.com/user-attachments/assets/2de1eec0-e0f2-400a-a06f-3bc49857f3a5" />
  
 ---
  
