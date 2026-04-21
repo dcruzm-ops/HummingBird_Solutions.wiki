@@ -336,21 +336,18 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-3-6-1"></a>
 #### 3.6.1 Estándares CSS
- 
 - Evitar estilos inline.
 - Reutilizar componentes y estilos compartidos.
 - Mantener consistencia visual por rol/módulo.
  
 <a id="sec-3-6-2"></a>
 #### 3.6.2 Estándares JavaScript
- 
 - Separar scripts por responsabilidad.
 - Evitar lógica de negocio crítica en cliente.
 - Mantener validaciones de servidor como fuente de verdad.
  
 <a id="sec-3-6-3"></a>
 #### 3.6.3 Estándares HTML
- 
 - Uso semántico de estructura en vistas.
 - Formularios con validación clara y mensajes comprensibles.
 - Consistencia de navegación y accesibilidad base.
@@ -362,7 +359,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-1"></a>
 ### 4.1 Hallazgos, deuda técnica y observaciones
- 
 1. Coexistencia de controladores con alcance similar (`FincaController` y `FincasController`) sugiere evolución incremental.
 2. En `04_creacion_stored_procedures.sql` existen bloques repetidos de procedimientos en el histórico del archivo.
 3. Persisten scripts de compatibilidad para normalizar roles/permisos por diferencias históricas de esquema.
@@ -370,7 +366,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-2"></a>
 ### 4.2 Reglas de negocio consolidadas
- 
 - Decisión técnica válida: `Califica` / `No Califica`.
 - Si finca califica, se genera plan preliminar para ciclo siguiente.
 - Tope de ajuste de pago limitado por configuración y tope institucional de 40%.
@@ -380,7 +375,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-3"></a>
 ### 4.3 Seguridad y control de acceso
- 
 - JWT en API y cookie auth en WebApp.
 - Autorización por rol + políticas por permisos.
 - Throttle de intentos de login por email/IP.
@@ -388,7 +382,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-4"></a>
 ### 4.4 Consideraciones no funcionales
- 
 - **Mantenibilidad:** separación por capas y proyectos.
 - **Escalabilidad:** modelo extensible de permisos y configuración de pagos.
 - **Rendimiento:** uso de SPs/vistas para operaciones de reporte.
@@ -397,7 +390,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-5"></a>
 ### 4.5 Decisiones de diseño
- 
 - Arquitectura por capas para desacoplar UI/API/negocio/datos.
 - Control de acceso granular por permisos.
 - Motor de pagos basado en configuración activa versionable.
@@ -405,7 +397,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-6"></a>
 ### 4.6 Conclusión
- 
 El sistema PSA Costa Rica, según su estado implementado en repositorio, evidencia una arquitectura y diseño funcionales coherentes para un entorno académico/profesional en fase madura de construcción. El documento queda actualizado al estado real del software, mantiene la estructura original del IAS y explicita vacíos de corroboración sin inventar comportamiento no sustentado en código.
  
 
