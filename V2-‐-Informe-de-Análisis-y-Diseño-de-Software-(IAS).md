@@ -50,7 +50,7 @@ El presente documento corresponde al **Informe de Análisis y Diseño de Softwar
 <a id="sec-1-1"></a>
 ### 1.1 Propósito
  
-Presentar, en estilo académico y técnico, el análisis y diseño de la solución implementada, en formato apto para publicación en Wiki y alineado con la arquitectura y módulos efectivos del sistema.
+El propósito de este documento es detallar la propuesta de diseño del sistema, de manera que el equipo cuente con una referencia clara para la implementación del software. Se documentan componentes técnicos, visuales, estructurales y de navegación que permitan mantener consistencia durante el desarrollo del MVP y en futuras iteraciones.
  
 <a id="sec-1-2"></a>
 ### 1.2 Antecedentes
