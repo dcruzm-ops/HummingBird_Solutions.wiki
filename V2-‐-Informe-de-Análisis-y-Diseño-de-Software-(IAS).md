@@ -295,7 +295,8 @@ Autenticado
 └── Mi perfil
 ```
  
-[Insertar mapa de navegación aquí]
+<img width="1500" height="500" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/51a8d552-de5c-4adf-8597-4b6c65983048" />
+
  
 ---
  
