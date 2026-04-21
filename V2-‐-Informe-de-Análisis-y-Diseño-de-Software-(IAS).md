@@ -304,22 +304,32 @@ Autenticado
 <a id="sec-3-5"></a>
 ### 3.5 Wireframes
  
-<a id="sec-3-5-1"></a>
-#### 3.5.1 Definición
- 
-Los wireframes se mantienen como artefacto de referencia UX/UI para validar estructura de pantallas y flujo por rol.
- 
-<a id="sec-3-5-2"></a>
-#### 3.5.2 Consideraciones
- 
-- Se corroboran vistas funcionales implementadas para autenticación, dashboards, fincas, evaluaciones, pagos, administración, reportes, notificaciones y perfil.
-- `Pendiente de validación`: consolidación final de un paquete único de wireframes finales alineado 1:1 con cada pantalla productiva.
- 
-<a id="sec-3-5-3"></a>
-#### 3.5.3 Ejemplo Wireframe
- 
-[Insertar ejemplo de wireframe aquí]
- 
+3.5.1 Consideraciones
+Para el proyecto PSA Costa Rica, los wireframes deben servir como guía para:
+
+Validar la experiencia de usuario por rol
+Alinear el diseño visual con la temática ambiental
+Identificar pantallas pendientes antes del desarrollo
+Confirmar estructura de formularios, tablas, tarjetas y paneles
+Mantener consistencia entre modo claro y modo oscuro
+Pantallas identificadas en prototipos preliminares
+Inicio de sesión
+Registro de usuario
+Panel de propietario
+Panel de ingeniero forestal
+Panel de administración
+Variante en modo claro y modo oscuro
+Recuperar contraseña
+Registro de finca
+Detalle de finca
+Formulario de evaluación técnica
+Historial de pagos
+Configuración de parámetros de pago
+Auditoría / logs
+Reportes
+El siguiente enlace corresponde a las pantallas prototipadas del sistema.
+
+Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wireframes?node-id=0-1&t=m2om1e9REqDA1VFH-1
 ---
  
 <a id="sec-3-6"></a>
