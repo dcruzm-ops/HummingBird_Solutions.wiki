@@ -130,11 +130,12 @@ Decisiones arquitectónicas observadas:
  
 ##### 3.1.1.1 Diagrama de arquitectura
  
-[Insertar diagrama de arquitectura aquí]
+<img width="500" height="400" alt="diagrama arquitectura" src="https://github.com/user-attachments/assets/cc3f8ca8-ac34-46b9-aa53-f7ca49ac5b5a" />
+
  
 ##### 3.1.1.2 Diagrama de despliegue
  
-[Insertar diagrama de despliegue aquí]
+<img width="200" height="400" alt="despliegue" src="https://github.com/user-attachments/assets/8efaeb52-a474-4d2e-b3fb-59e11f3f6526" />
  
 <a id="sec-3-1-2"></a>
 #### 3.1.2 Modelo de Base de Datos
