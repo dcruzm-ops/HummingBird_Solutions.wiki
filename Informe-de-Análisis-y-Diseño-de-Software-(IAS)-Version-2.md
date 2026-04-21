@@ -1,13 +1,4 @@
 # Informe de Análisis y Diseño de Software (IAS)
-## PSA Costa Rica - Versión Final Regenerada desde Implementación
-
-> **Estado del documento:** Regenerado desde el estado real del repositorio y scripts de base de datos.
->
-> **Base de verdad usada:** implementación actual (WebApp, WebAPI, AppCore, DataAccess, Entidades/DTOs y SQL).
->
-> **Nota de alcance:** Este IAS sustituye la lectura operativa del documento histórico. El documento histórico se usa únicamente como referencia de estructura, no como fuente de verdad funcional.
-
----
 
 ## 1. Introducción
 
