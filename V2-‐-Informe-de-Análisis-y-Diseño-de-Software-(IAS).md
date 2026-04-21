@@ -161,7 +161,8 @@ Observaciones de consistencia:
  
 ##### 3.1.2.1 Diagrama de base de datos
  
-[Insertar modelo de datos aquí]
+<img width="3927" alt="Base de Datos - PSA Costa Rica" src="https://github.com/user-attachments/assets/f4f6539d-3412-4e24-93d8-ac0c3e0d0cca" />
+
  
 <a id="sec-3-1-3"></a>
 #### 3.1.3 Modelo de Objetos
