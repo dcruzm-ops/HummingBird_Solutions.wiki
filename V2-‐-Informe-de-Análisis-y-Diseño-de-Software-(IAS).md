@@ -494,7 +494,7 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-4-6"></a>
 ### 4.6 Conclusión
-El sistema PSA Costa Rica, según su estado implementado en repositorio, evidencia una arquitectura y diseño funcionales coherentes para un entorno académico/profesional en fase madura de construcción. El documento queda actualizado al estado real del software, mantiene la estructura original del IAS y explicita vacíos de corroboración sin inventar comportamiento no sustentado en código.
+El sistema PSA Costa Rica, según su estado en el repositorio, muestra una arquitectura y diseño funcionales que son coherentes para un entorno académico o profesional en una etapa avanzada de construcción. El documento refleja el estado real del software, conserva la estructura original del IAS y señala vacíos de corroboración sin inventar comportamientos que no están respaldados por el código.
  
 
 <br class="Apple-interchange-newline">
