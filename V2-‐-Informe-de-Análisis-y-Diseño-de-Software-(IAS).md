@@ -183,29 +183,121 @@ Objetos/DTOs de negocio más relevantes en la versión final:
  
 <a id="sec-3-2"></a>
 ### 3.2 Diseño Gráfico
- 
+
+El diseño gráfico del sistema parte de la línea visual observada en los wireframes preliminares. La propuesta busca transmitir una identidad asociada con sostenibilidad, naturaleza, trazabilidad y claridad operativa.
+
 <a id="sec-3-2-1"></a>
 #### 3.2.1 Paleta de Colores
- 
-`Pendiente de validación`: el repositorio no centraliza en un solo documento final una paleta oficial homologada. Existen vistas y estilos distribuidos en WebApp.
- 
-Recomendación para la documentación Wiki del curso/proyecto:
- 
-- Mantener línea visual orientada a sostenibilidad.
-- Definir tokens de color oficiales (modo claro/oscuro) en documento UI separado.
- 
+
+La interfaz contempla soporte para **modo claro** y **modo oscuro**, ambos requeridos dentro del alcance del sistema.
+
+##### Paleta base propuesta
+
+**Modo claro**
+- Fondo principal: `#F4F7F3` <img width="100" height="14" alt="colores" src="https://github.com/user-attachments/assets/527e2ce8-ebf4-484f-8b9e-49fc8cb6db54" />
+
+- Superficie: `#FFFFFF` <img width="100" height="14" alt="ffffff" src="https://github.com/user-attachments/assets/c2755970-d632-4d21-b9d4-f8df5c28343b" />
+
+- Borde suave: `#D8E3D6` <img width="100" height="14" alt="color" src="https://github.com/user-attachments/assets/88e94c91-bde0-49fe-afae-59e67e11ffed" />
+
+- Texto principal: `#162117` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/6c965d6c-da1e-4a14-aa4d-7765e1e19a34" />
+
+- Texto secundario: `#5F6E61` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/f629779f-6dd2-4f34-962d-3fab02c5f53e" />
+
+- Verde principal: `#24742E` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/ad09eff3-4260-4b4b-9a75-6df72a0e837f" />
+
+- Verde de acción: `#2E9739` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/2eb1cc59-cf6b-44fb-8a1d-20635e959c5e" />
+
+
+**Modo oscuro**
+- Fondo principal: `#07140B` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/5b689282-32db-47e3-acfc-321df865b914" />
+
+- Superficie: `#0E1F12` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/061c97d3-f91f-4b95-8b8c-5ac99f8e6626" />
+
+- Borde suave: `#1E3A24` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/a3061693-f7f2-4414-b34e-3faea565e873" />
+
+- Texto principal: `#EAF2EA` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/4346b5a3-e066-49ea-97aa-b3f2fbe24a97" />
+
+- Texto secundario: `#A9B5A9` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/6252dce7-3c37-4666-b66c-606dd228fb2a" />
+
+- Verde principal: `#2E9739` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/0856c557-6e45-4bc2-808c-08ccb9fdbd67" />
+
+- Verde de acción: `#39A845` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/f1391756-e56a-42c7-8fb3-2d049feabd49" />
+
+
+##### Colores complementarios por estado
+
+- Éxito / aprobado: `#2E9739` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/f1cdde29-d75a-4833-bd2f-b06c28ed539c" />
+
+- Advertencia / pendiente: `#C99612` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/e190db30-74c2-4aa7-a602-0bf5b485221a" />
+
+- Error / rechazo: `#D94A4A` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/4190d858-e6d5-4f6d-9fd9-b2808e65a3ee" />
+
+- Información / navegación técnica: `#0EA5C6` <img width="100" height="14" alt="image" src="https://github.com/user-attachments/assets/5fffcf20-222e-4f4b-a183-acee026eeba2" />
+
+
+##### Justificación visual
+
+- El verde domina la identidad del producto por su asociación directa con ambiente, bosque, finca y protección.
+- El contraste entre fondos y superficies facilita lectura en paneles administrativos.
+- El uso de colores por estado ayuda a identificar rápidamente aprobación, pendientes, rechazo y acciones críticas.
+- La coexistencia de modo claro y oscuro favorece accesibilidad visual y alineación con el prototipo actual.
+
 <a id="sec-3-2-2"></a>
 #### 3.2.2 Tipografía
- 
-`No se pudo corroborar en el código` una especificación tipográfica formal única como artefacto de diseño final. Se recomienda estandarizar tipografía en guía visual formal del sistema.
- 
+
+Se propone utilizar la fuente **Inter** como tipografía principal del sistema.
+
+##### Justificación de la tipografía propuesta
+
+- Alta legibilidad en interfaces web.
+- Buen comportamiento en tamaños pequeños y medianos.
+- Apariencia moderna, limpia y profesional.
+- Adecuada para paneles, tablas, formularios y dashboards.
+
+##### Escala tipográfica sugerida
+
+- Tamaño base: `16px`
+- Texto secundario / ayuda: `14px`
+- H1: `40px`
+- H2: `30px`
+- H3: `24px`
+- H4: `20px`
+- Etiquetas y estados: `12px – 14px`
+
+##### Reglas de uso
+
+- Encabezados con mayor peso visual.
+- Texto descriptivo con peso normal o medio.
+- Etiquetas de estado con contraste fuerte y lectura inmediata.
+- Mantener consistencia entre formularios, tarjetas, tablas y módulos de navegación.
+
 <a id="sec-3-2-3"></a>
 #### 3.2.3 Imágenes y Recursos
- 
-Se identifican recursos gráficos en repositorio (`PSA.Images`) y vistas con componentes compartidos. Para Wiki:
- 
-- Usar imágenes optimizadas y versionadas.
-- Mantener placeholders de diagramas en este IAS y ubicar arte final en carpeta de documentación.
+
+##### Recursos definidos o identificados
+
+- **Logo preliminar del sistema** con ícono de árbol en verde.
+- Íconos de apoyo para paneles de usuario, propiedad, pagos, auditoría y reportes.
+- Prototipos preliminares en Figma para autenticación y dashboards por rol.
+
+##### Recomendaciones de uso
+
+- Formatos permitidos: `.png`, `.jpg`, `.svg`
+- Priorizar `.svg` para íconos y logos
+- Tamaño máximo recomendado por recurso raster: `500KB`
+- Mantener estilo visual coherente entre íconos
+- Usar imágenes solo cuando aporten contexto funcional y no recarguen la interfaz
+
+##### Logo del sistema
+
+La siguiente figura corresponderá al logo del sistema validado para el proyecto.
+
+
+<a href="https://github.com/user-attachments/assets/d228adf9-6958-4b7a-832f-979922991a45">
+  <img width="1024" alt="PSA Costa Rica " src="https://github.com/user-attachments/assets/d228adf9-6958-4b7a-832f-979922991a45" />
+</a>
+
  
 ---
  
