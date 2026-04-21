@@ -428,21 +428,26 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
  
 <a id="sec-3-6-1"></a>
 #### 3.6.1 Estándares CSS
-- Evitar estilos inline.
-- Reutilizar componentes y estilos compartidos.
-- Mantener consistencia visual por rol/módulo.
+- Evitar el uso de estilos inline en las vistas Razor.
+- Centralizar estilos en archivos CSS reutilizables (variables.css, layout, componentes).
+- Mantener consistencia visual entre módulos (Propietario, Ingeniero, Administrador).
+- Uso de clases reutilizables basadas en Bootstrap para estructura y diseño responsivo.
  
 <a id="sec-3-6-2"></a>
 #### 3.6.2 Estándares JavaScript
-- Separar scripts por responsabilidad.
-- Evitar lógica de negocio crítica en cliente.
-- Mantener validaciones de servidor como fuente de verdad.
+- Separar scripts por vista o funcionalidad (ej: RegistrarFinca.js, MisFincas.js).
+- Evitar lógica de negocio en el cliente; toda validación crítica se realiza en la API.
+- Uso de fetch o servicios JS para consumir endpoints del WebAPI.
+- Manejo de eventos del DOM (ej: DOMContentLoaded) para inicializar scripts.
+- Mostrar mensajes de error/éxito al usuario según respuesta del API.
  
 <a id="sec-3-6-3"></a>
 #### 3.6.3 Estándares HTML
-- Uso semántico de estructura en vistas.
-- Formularios con validación clara y mensajes comprensibles.
-- Consistencia de navegación y accesibilidad base.
+- Uso de HTML semántico en vistas Razor (form, section, nav, etc.).
+- Formularios con validaciones claras (required, mensajes de error visibles).
+- Uso de @Html.AntiForgeryToken() en formularios POST.
+- Navegación coherente entre vistas (Mis Fincas → Detalle → Evaluación).
+- Accesibilidad básica: etiquetas claras, botones identificables y estructura ordenada.
  
 ---
  
