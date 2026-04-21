@@ -69,7 +69,6 @@ El IAS histórico se utiliza únicamente como referencia de estructura documenta
  
 <a id="sec-1-3"></a>
 ### 1.3 Audiencia
- 
 - Equipo de desarrollo.
 - Equipo de calidad.
 - Coordinación académica y gestión de proyecto.
