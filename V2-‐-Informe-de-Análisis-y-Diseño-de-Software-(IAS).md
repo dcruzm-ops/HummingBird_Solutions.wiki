@@ -157,7 +157,6 @@ Observaciones de consistencia:
  
 - Existen scripts de normalización para variantes históricas de tabla (`RolesPermisos` / `RolPermisos`).
 - Se refuerza una única configuración de pago activa con índice filtrado.
-- `No se pudo corroborar en el código` una integración bancaria externa productiva, aunque existe tabla transaccional.
  
 ##### 3.1.2.1 Diagrama de base de datos
  
@@ -459,7 +458,6 @@ Enlace a los Wireframes: https://www.figma.com/design/Gb7LjSbR4Zq6xulB4Z9p9l/wir
 1. Coexistencia de controladores con alcance similar (`FincaController` y `FincasController`) sugiere evolución incremental.
 2. En `04_creacion_stored_procedures.sql` existen bloques repetidos de procedimientos en el histórico del archivo.
 3. Persisten scripts de compatibilidad para normalizar roles/permisos por diferencias históricas de esquema.
-4. Tabla `TransaccionesPago` existe, pero `No se pudo corroborar en el código` integración bancaria real de extremo a extremo.
  
 <a id="sec-4-2"></a>
 ### 4.2 Reglas de negocio consolidadas
