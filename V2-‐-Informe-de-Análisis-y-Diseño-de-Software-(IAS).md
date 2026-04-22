@@ -176,7 +176,10 @@ Objetos/DTOs de negocio más relevantes en la versión final:
  
 ##### 3.1.3.1 Diagrama de clases
  
-<img width="900" height="350" alt="clases" src="https://github.com/user-attachments/assets/2de1eec0-e0f2-400a-a06f-3bc49857f3a5" />
+<img width="1448" height="1086" alt="Diagrama clases de la aplicacion" src="https://github.com/user-attachments/assets/e0a8964a-743f-4fdd-9ce3-98320916a024" />
+
+<img width="1672" height="941" alt="Diagrama Clases del Dominio" src="https://github.com/user-attachments/assets/1aa16967-945d-463c-bf51-746db5fe11a3" />
+
  
 ---
  
